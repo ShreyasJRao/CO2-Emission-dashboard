@@ -1,0 +1,22 @@
+# Ignore Power BI autosave and temp files
+*.pbix.autosave
+*.pbit.autosave
+~$*
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore VS Code settings (if any)
+.vscode/
+
+# Ignore node_modules (if you ever add JS scripts)
+node_modules/
+
+# Ignore environment files (if you add APIs later)
+.env
+.env.*
+
+# Ignore zip archives (optional)
+*.zip
